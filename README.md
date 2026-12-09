@@ -53,8 +53,8 @@ Python 3.10 or later is recommended. Tkinter must also be available in the Pytho
 Clone the repository:
 
 ```bash
-git clone https://github.com/KhalidHouran/COMP3106-Risk-Aware-Maze-Solver.git
-cd COMP3106-Risk-Aware-Maze-Solver
+git clone https://github.com/KhalidHouran/COMP3106-Maze-Solver-Final.git
+cd COMP3106-Maze-Solver-Final
 ```
 
 Install the required dependencies:
@@ -158,7 +158,7 @@ Execution times may vary depending on hardware and system workload.
 ## Project Structure
 
 ```text
-COMP3106-Risk-Aware-Maze-Solver/
+COMP3106-Risk-Aware-Maze-Final/
 ├── main.py
 ├── maze.py
 ├── search.py
